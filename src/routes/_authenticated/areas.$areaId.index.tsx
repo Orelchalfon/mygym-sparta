@@ -175,7 +175,7 @@ function ExerciseCard({
         <Link
           to="/areas/$areaId/exercise/$exerciseId"
           params={{ areaId, exerciseId: ex.id }}
-          className="mt-auto inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-primary font-bold text-primary-foreground shadow-md shadow-primary/20 transition-[filter,transform] hover:brightness-110 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+          className="mt-auto inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-primary font-bold text-primary-foreground shadow-[0_4px_6px_-1px_var(--tw-shadow-color),0_2px_4px_-2px_var(--tw-shadow-color)] shadow-primary/20 transition-[filter,transform] hover:brightness-110 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
         >
           <Play className="size-4 fill-current" aria-hidden />
           {done % ex.sets > 0 ? "המשך אימון" : "התחל אימון"}

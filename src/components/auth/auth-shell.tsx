@@ -38,7 +38,7 @@ export function AuthShell({ step, children }: AuthShellProps) {
           aria-label="ספרטא — חזרה לדף הבית"
           className="flex min-h-11 items-center gap-2 rounded-lg px-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
-          <span className="flex size-10 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-lg shadow-primary/30">
+          <span className="flex size-10 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-[0_10px_15px_-3px_var(--tw-shadow-color),0_4px_6px_-4px_var(--tw-shadow-color)] shadow-primary/30">
             <Dumbbell className="size-5" aria-hidden />
           </span>
           <span className="text-xl font-black tracking-tight text-foreground">ספרטא</span>
