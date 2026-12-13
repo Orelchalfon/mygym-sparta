@@ -260,7 +260,7 @@ function ExercisePage() {
     return (
       <div className={cn(shell, "items-center justify-center gap-6 px-6 text-center")}>
         {live}
-        <div className="grid size-24 place-items-center rounded-full bg-primary text-primary-foreground shadow-xl shadow-primary/30 animate-in zoom-in-50 [animation-duration:300ms]">
+        <div className="grid size-24 place-items-center rounded-full bg-primary text-primary-foreground shadow-glow-xl shadow-primary/30 animate-in zoom-in-50 [animation-duration:300ms]">
           <Trophy className="size-11" aria-hidden />
         </div>
         <div role="status">
@@ -377,7 +377,7 @@ function ExercisePage() {
                 className={cn(
                   "grid h-8 min-w-8 place-items-center rounded-full px-2 text-sm font-bold tabular-nums transition-colors duration-200",
                   done && "bg-primary/15 text-primary",
-                  current && "bg-primary text-primary-foreground shadow-md shadow-primary/30",
+                  current && "bg-primary text-primary-foreground shadow-glow-md shadow-primary/30",
                   !done && !current && "bg-muted text-muted-foreground",
                 )}
               >
@@ -397,7 +397,7 @@ function ExercisePage() {
           <Button
             onClick={finishSet}
             disabled={busy}
-            className="h-16 w-full rounded-2xl text-lg font-black shadow-xl shadow-primary/30 active:scale-[0.98] [&_svg]:size-5"
+            className="h-16 w-full rounded-2xl text-lg font-black shadow-glow-xl shadow-primary/30 active:scale-[0.98] [&_svg]:size-5"
           >
             {busy ? <Loader2 className="animate-spin" aria-hidden /> : <Check aria-hidden />}
             {busy ? "שומר..." : "סיימתי סט"}
