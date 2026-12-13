@@ -63,6 +63,15 @@
   --shadow-2xl: var(--shadow-2xl);
 }
 
+/* Coloured shadows (e.g. `shadow-glow-xl shadow-primary/30`). The shadow-* sizes above are
+   var() aliases Tailwind can't recolour, so glows need literal lengths. */
+@theme {
+  --shadow-glow-md: 0 4px 6px -1px rgb(0 0 0 / 0.08), 0 2px 4px -2px rgb(0 0 0 / 0.08);
+  --shadow-glow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.08);
+  --shadow-glow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --shadow-glow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+}
+
 /*
  * App theme — Sparta brand (matches the landing). Light and dark are designed
  * together; reds are tuned so white button text passes AA (light primary

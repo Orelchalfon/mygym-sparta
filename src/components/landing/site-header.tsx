@@ -29,7 +29,7 @@ export function SiteHeader() {
         className={cn(
           "landing-rise mx-auto border transition-[max-width,background-color,border-color,border-radius,box-shadow] duration-500",
           pill
-            ? "max-w-5xl rounded-[1.75rem] border-border bg-card/85 shadow-2xl shadow-black/40 backdrop-blur-xl"
+            ? "max-w-5xl rounded-[1.75rem] border-border bg-card/85 shadow-glow-2xl shadow-black/40 backdrop-blur-xl"
             : "max-w-7xl rounded-[1.75rem] border-transparent bg-transparent",
         )}
       >

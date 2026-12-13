@@ -93,7 +93,7 @@ function PhoneScreen() {
                 done
                   ? "bg-primary/20 text-primary"
                   : current
-                    ? "bg-primary text-primary-foreground shadow-[0_4px_6px_-1px_var(--tw-shadow-color),0_2px_4px_-2px_var(--tw-shadow-color)] shadow-primary/30"
+                    ? "bg-primary text-primary-foreground shadow-glow-md shadow-primary/30"
                     : "bg-muted text-muted-foreground"
               }`}
             >
@@ -104,7 +104,7 @@ function PhoneScreen() {
       </div>
 
       {/* end-set button */}
-      <div className="mt-auto flex h-12 w-full items-center justify-center gap-2 rounded-2xl bg-primary text-sm font-black text-primary-foreground shadow-[0_10px_15px_-3px_var(--tw-shadow-color),0_4px_6px_-4px_var(--tw-shadow-color)] shadow-primary/30">
+      <div className="mt-auto flex h-12 w-full items-center justify-center gap-2 rounded-2xl bg-primary text-sm font-black text-primary-foreground shadow-glow-lg shadow-primary/30">
         <Check className="size-4" />
         סיימתי סט
       </div>
